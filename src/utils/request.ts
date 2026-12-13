@@ -15,7 +15,7 @@ const service = axios.create({
 service.interceptors.request.use(
   (config) => {
     // 在发送请求之前做些什么
-    const token = localStorage.getItem('token')
+    const token = sessionStorage.getItem('token')
     if (token) {
       config.headers.Authorization = `Bearer ${token}`
     }
@@ -31,6 +31,8 @@ service.interceptors.request.use(
 // 响应拦截器
 service.interceptors.response.use(
   (response: AxiosResponse) => {
+    if (response.config.responseType === 'blob')
+      return response.data
     const res = response.data
 
     // 这里可以根据后端的响应结构定制
@@ -48,7 +50,8 @@ service.interceptors.response.use(
       switch (error.response.status) {
         case 401:
           // 未授权，清除 token 并跳转到登录页
-          localStorage.removeItem('token')
+          sessionStorage.removeItem('token')
+          sessionStorage.removeItem('userInfo')
           window.location.href = '/login'
           break
         case 403:

@@ -23,6 +23,9 @@ importers:
       qs:
         specifier: ^6.14.0
         version: 6.14.0
+      signature_pad:
+        specifier: ^5.0.0
+        version: 5.1.9
       vue:
         specifier: ^3.5.13
         version: 3.5.22(typescript@5.9.3)
@@ -4822,6 +4825,9 @@ packages:
 
   signal-exit@3.0.7:
     resolution: {integrity: sha512-wnD2ZE+l+SPC/uoS0vXeE9L1+0wuaMqKlfz9AMUo38JsyLSBWSFcHR1Rri62LZc12vLr1gb3jl7iwQhgwpAbGQ==}
+
+  signature_pad@5.1.9:
+    resolution: {integrity: sha512-APnSztiw0vu8QHIErCv6+8GcqZHImLaq4nnQSvPaUaN8KjevB78OqnQMI0qTpO61JwsDJiungHsSNEY5P+fI+w==}
 
   sirv@2.0.4:
     resolution: {integrity: sha512-94Bdh3cC2PKrbgSOUqTiGPWVZeSiXfKOVZNJniWoqrWrRkB1CJzBU3NEbiTsPcYy1lDsANA/THzS+9WBiy5nfQ==}
@@ -10996,6 +11002,8 @@ snapshots:
       side-channel-weakmap: 1.0.2
 
   signal-exit@3.0.7: {}
+
+  signature_pad@5.1.9: {}
 
   sirv@2.0.4:
     dependencies:

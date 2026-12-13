@@ -75,7 +75,7 @@ export default defineConfig({
     historyApiFallback: true,
     proxy: {
       '/api': {
-        target: 'https://feng-fortitude.com',
+        target: process.env.API_PROXY_TARGET || 'https://feng-fortitude.com',
         changeOrigin: true,
         secure: true, // 如果目标网站证书有问题可以设置为 false
       },

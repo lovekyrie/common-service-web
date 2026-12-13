@@ -3,6 +3,11 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 const businessRoutes: Array<RouteRecordRaw> = [
   {
+    path: '/signature',
+    name: 'signature',
+    component: () => import('@/views/signature/index.vue'),
+  },
+  {
     path: '/service',
     name: 'service',
     component: () => import(/* webpackChunkName: "service" */ '@/views/service/list.vue'),
@@ -56,8 +61,16 @@ const businessRoutes: Array<RouteRecordRaw> = [
 
 const routes: Array<RouteRecordRaw> = [
   {
+    path: '/sign',
+    name: 'mobileSignature',
+    props: route => ({ key: route.hash }),
+    meta: { public: true },
+    component: () => import('@/views/signature/MobileSign.vue'),
+  },
+  {
     path: '/login',
     name: 'login',
+    meta: { public: true },
     component: () => import('@/views/Login.vue'), // 页面刚进入的时候肯定需要显示，所以不需要懒加载
   },
   {

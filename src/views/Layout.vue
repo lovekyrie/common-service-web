@@ -60,6 +60,11 @@ const baseMenus: MenuSource[] = [
     ],
   },
   {
+    text: '扫码签名',
+    icon: 'edit',
+    routerName: 'signature',
+  },
+  {
     text: '关于我们',
     icon: 'message',
     routerName: 'about',
