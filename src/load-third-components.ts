@@ -1,5 +1,6 @@
 import { Alert, Aside, Button, Card, Checkbox, Col, Container, DatePicker, Dialog, Dropdown, DropdownItem, DropdownMenu, Footer, Form, FormItem, Header, Icon, Input, InputNumber, Main, Menu, MenuItem, MenuItemGroup, Message, MessageBox, Option, Radio, RadioButton, RadioGroup, Row, Select, Submenu, Table, TableColumn, Tag, Tree } from 'element-ui'
 import Vue from 'vue'
+import 'element-ui/lib/theme-chalk/index.css'
 
 Vue.component(Container.name, Container)
 Vue.component(Header.name, Header)
